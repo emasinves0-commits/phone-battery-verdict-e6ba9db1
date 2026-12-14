@@ -3,8 +3,8 @@
 import os
 
 LINE = (
-    "At 3%, my verdict: you used my flashlight to find the charger, "
-    "then filmed the sunset you drove two hours to watch."
+    "At 3%, I gave my life so you could watch a digital moped circle "
+    "your apartment for twenty minutes instead of just putting on pants."
 )
 
 
